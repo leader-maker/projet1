@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiche de présentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Fiche de présentation - Sabidani Emmanuel</h1>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <!-- Champ NOM -->
+            <label for="nom">NOM :</label>
+            <input type="text" id="nom" name="NOM"><br><br>
+
+            <!-- Champ PRENOM -->
+            <label for="prenom">PRÉNOM :</label>
+            <input type="text" id="prenom" name="PRENOM"><br><br>
+
+            <!-- Champ DATE_DE_NAISSANCE -->
+            <label for="date_de_naissance">DATE DE NAISSANCE :</label>
+            <input type="date" id="date_de_naissance" name="DATE_DE_NAISSANCE"><br><br>
+
+            <!-- Section photo -->
+            <h3>Choisissez une photo</h3>
+            <input type="file" id="photo" accept="image/*">
+            <img id="prevu" style="max-width: 300px; max-height: 300px; display: none;">
+            <h4>Voir la photo sélectionnée</h4>
+        </section>
+
+        <section class="bio-section">
+            <!-- Champ BIO -->
+            <label for="bio">BIO :</label>
+            <textarea id="bio" name="BIO" rows="6" cols="50" required></textarea><br><br>
+        </section>
+
+        <section class="links-section">
+            <p class="souligne">Mes liens cliquables<br><h5>Cliquez ici pour rejoindre différents sites</h5></p>
+            <ul>
+                <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/" target="_blank">LinkedIn</a></li>
+                <li><a href="https://web.telegram.org/" target="_blank">Telegram</a></li>
+                <li><a href="https://web.whatsapp.com/" target="_blank">WhatsApp</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="position">
+        <a href="mailto:©2025_SABIDANIEMMANUEL9@gmail.com">©2025_SABIDANIEMMANUEL9@gmail.com</a>
+    </footer>
+</body>
+</html>
